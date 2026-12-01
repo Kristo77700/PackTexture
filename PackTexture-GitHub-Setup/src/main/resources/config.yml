@@ -1,0 +1,40 @@
+# Association automatique entre l'identifiant mob_id Aventhyr et le modele PackTexture.
+# scale agrandit ou reduit le modele ; offset-y ajuste sa hauteur sur le mob.
+{
+  "settings": {
+    "hide-vanilla-mob": true,
+    "log-unmapped-mobs": true
+  },
+  "mobs": {
+    "slime_roi": {
+      "model": "slime_roi",
+      "scale": 1.55,
+      "offset-y": -1.0
+    },
+    "roi_des_gobelins": {
+      "model": "roi_des_gobelins",
+      "scale": 1.05,
+      "offset-y": -1.0
+    },
+    "slime_rapide": {
+      "model": "slime_rapide",
+      "scale": 0.85,
+      "offset-y": -1.0
+    },
+    "mini_gobelin": {
+      "model": "mini_gobelin",
+      "scale": 0.8,
+      "offset-y": -1.0
+    },
+    "guerrier_gobelin": {
+      "model": "guerrier_gobelin",
+      "scale": 1.0,
+      "offset-y": -1.0
+    },
+    "dummy_epouvantail": {
+      "model": "dummy_epouvantail",
+      "scale": 1.0,
+      "offset-y": -1.0
+    }
+  }
+}

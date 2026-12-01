@@ -1,0 +1,15 @@
+name: PackTexture
+version: 1.0.0
+main: fr.aventhyr.packtexture.PackTexturePlugin
+api-version: '26.3'
+author: Aventhyr
+description: Affiche des modeles 3D personnalisés pour les mobs Aventhyr.
+commands:
+  packtexture:
+    description: Gestion du plugin PackTexture
+    usage: /packtexture
+    permission: packtexture.admin
+permissions:
+  packtexture.admin:
+    description: Autorise l'utilisation des commandes PackTexture
+    default: op

@@ -1,0 +1,5 @@
+ÉTAT DE LIVRAISON — PackTexture 1.0.0
+- Pack de ressources Minecraft Java 26.3 : créé et contrôlé (JSON valides, archive ZIP lisible).
+- Projet source du plugin Paper 26.3 : créé.
+- JAR compilé : NON FOURNI dans cette livraison. L'environnement de fabrication ne dispose que de Java 21 et n'a pas accès au dépôt Maven Paper ; Paper 26.3 nécessite Java 25. Ne placez donc pas le ZIP source dans le dossier plugins : ce n'est pas un .jar.
+- La compilation doit être faite avec JDK 25 et Gradle, en utilisant le build Paper API 26.3.build.258-stable indiqué dans build.gradle.kts.

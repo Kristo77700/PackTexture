@@ -1,0 +1,11 @@
+PACKTEXTURE — INSTALLATION AUTOMATIQUE
+
+1) Ouvre ton dépôt GitHub : https://github.com/Kristo77700/PackTexture
+2) Clique sur Add file > Upload files.
+3) Décompresse cette archive sur ton ordinateur. Glisse-dépose TOUS les fichiers et dossiers qu’elle contient (y compris le dossier .github) dans la page GitHub.
+4) Clique sur Commit changes.
+5) Ouvre l’onglet Actions : le workflow Build PackTexture doit démarrer.
+6) Quand le workflow est terminé avec une coche verte, ouvre son exécution puis la section Artifacts. Télécharge PackTexture-1.0.0 : le fichier JAR est dedans.
+
+Le projet Gradle est à la racine du dépôt. Le resource pack est dans resource-pack/.
+Ne dépose pas l’archive ZIP complète dans le dossier plugins du serveur.
